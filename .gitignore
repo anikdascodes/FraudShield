@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Large source data and local archives
+data/raw/*.csv
+*.zip
+
+# Streamlit and test caches
+.streamlit/
+.pytest_cache/
+
+# Generated model and local outputs can be committed selectively
+data/processed/*.parquet
+data/processed/*.csv

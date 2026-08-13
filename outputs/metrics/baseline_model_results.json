@@ -1,0 +1,39 @@
+{
+  "dataset": {
+    "sample_rows": 509010,
+    "train_rows": 407208,
+    "test_rows": 101802,
+    "train_fraud_count": 550,
+    "test_fraud_count": 138,
+    "random_state": 42,
+    "stratified_split": true
+  },
+  "models": {
+    "logistic_regression": {
+      "threshold": 0.5,
+      "precision": 0.02524015822188736,
+      "recall": 0.9710144927536232,
+      "f1_score": 0.04920139526344777,
+      "roc_auc": 0.9910314825078804,
+      "confusion_matrix": {
+        "true_negative": 96489,
+        "false_positive": 5175,
+        "false_negative": 4,
+        "true_positive": 134
+      }
+    },
+    "random_forest": {
+      "threshold": 0.5,
+      "precision": 0.6727272727272727,
+      "recall": 0.8043478260869565,
+      "f1_score": 0.7326732673267327,
+      "roc_auc": 0.9952928202250779,
+      "confusion_matrix": {
+        "true_negative": 101610,
+        "false_positive": 54,
+        "false_negative": 27,
+        "true_positive": 111
+      }
+    }
+  }
+}

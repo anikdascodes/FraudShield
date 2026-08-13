@@ -1,0 +1,93 @@
+{
+  "analysis_dataset": "deterministic uniform PaySim subset",
+  "sample_fraction_of_raw_dataset": 0.08,
+  "sample_random_state": 42,
+  "rows": 509010,
+  "columns": 11,
+  "column_names": [
+    "step",
+    "type",
+    "amount",
+    "nameOrig",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "nameDest",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "isFraud",
+    "isFlaggedFraud"
+  ],
+  "data_types": {
+    "step": "int64",
+    "type": "str",
+    "amount": "float64",
+    "nameOrig": "str",
+    "oldbalanceOrg": "float64",
+    "newbalanceOrig": "float64",
+    "nameDest": "str",
+    "oldbalanceDest": "float64",
+    "newbalanceDest": "float64",
+    "isFraud": "int64",
+    "isFlaggedFraud": "int64"
+  },
+  "missing_values": {
+    "step": 0,
+    "type": 0,
+    "amount": 0,
+    "nameOrig": 0,
+    "oldbalanceOrg": 0,
+    "newbalanceOrig": 0,
+    "nameDest": 0,
+    "oldbalanceDest": 0,
+    "newbalanceDest": 0,
+    "isFraud": 0,
+    "isFlaggedFraud": 0
+  },
+  "duplicate_rows": 0,
+  "fraud_count": 688,
+  "non_fraud_count": 508322,
+  "fraud_rate": 0.001351643386181018,
+  "amount_summary": {
+    "count": 509010.0,
+    "mean": 180189.93258916325,
+    "std": 607673.3910013328,
+    "min": 0.0,
+    "50%": 74779.815,
+    "90%": 364622.06800000026,
+    "95%": 516545.1964999997,
+    "99%": 1623823.8186999925,
+    "max": 64234448.19
+  },
+  "fraud_rate_by_type": [
+    {
+      "type": "TRANSFER",
+      "transaction_count": 42497,
+      "fraud_count": 333,
+      "fraud_rate": 0.007835847236275503
+    },
+    {
+      "type": "CASH_OUT",
+      "transaction_count": 179082,
+      "fraud_count": 355,
+      "fraud_rate": 0.001982332116013893
+    },
+    {
+      "type": "CASH_IN",
+      "transaction_count": 111883,
+      "fraud_count": 0,
+      "fraud_rate": 0.0
+    },
+    {
+      "type": "DEBIT",
+      "transaction_count": 3186,
+      "fraud_count": 0,
+      "fraud_rate": 0.0
+    },
+    {
+      "type": "PAYMENT",
+      "transaction_count": 172362,
+      "fraud_count": 0,
+      "fraud_rate": 0.0
+    }
+  ]
+}
